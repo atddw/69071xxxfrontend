@@ -1,0 +1,271 @@
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* --- СТИЛИ СТРАНИЦЫ АВТОРИЗАЦИИ --- */
+.login-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.nav-link {
+    color: #4b0082;
+    text-decoration: underline;
+}
+
+.login-form input {
+    border: 1px solid #7a7a7a;
+    padding: 4px 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.login-form button {
+    background-color: #f0f0f0;
+    border: 1px solid #7a7a7a;
+    border-radius: 3px;
+    padding: 4px 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: #e5e5e5;
+}
+
+.main-title {
+    font-size: 42px;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-top: 40px;
+}
+
+
+/* --- СТИЛИ СТРАНИЦЫ РЕЙТИНГОВ --- */
+.site-header {
+    background-color: #ededed;
+    border-bottom: 1px solid #dcdcdc;
+    padding: 10px 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    height: 30px;
+    width: auto;
+}
+
+.menu-btn {
+    background: none;
+    border: 1px solid #b5b5b5;
+    border-radius: 4px;
+    font-size: 18px;
+    padding: 2px 8px;
+    cursor: pointer;
+    color: #555;
+}
+
+.menu-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.content-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Сетка карточек */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.icon-trend {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card-age {
+    font-size: 14px;
+    color: #666;
+}
+
+
+/* --- СТИЛИ МОДАЛЬНОГО ОКНА --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-window {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.close-btn:hover {
+    color: #333;
+}
+
+.modal-form {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal-form label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #111;
+    margin-top: 5px;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 10px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.modal-form input[type="text"],
+.modal-form input[type="date"] {
+    width: 100%;
+    padding: 8px 8px 8px 30px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.modal-form input[type="date"] {
+    padding-left: 10px; /* Для даты иконка не обязательна */
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.radio-group label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}

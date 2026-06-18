@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рейтинги</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-page" class="page">
+        <div class="login-header">
+            <a href="#" class="nav-link">Главная</a>
+            <form id="login-form" class="login-form">
+                <input type="text" value="administrator" placeholder="Логин" required>
+                <input type="password" value="••••••••" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+        </div>
+        <h1 class="main-title">Главная страница</h1>
+    </div>
+
+    <div id="rating-page" class="page hidden">
+        <header class="site-header">
+            <div class="header-left">
+                <img src="logo.png" alt="Vue Logo" class="logo">
+                <button id="menu-btn" class="menu-btn" title="Создать рейтинг">☰</button>
+            </div>
+        </header>
+
+        <main class="content-container">
+            <h1 class="page-title">Рейтинги</h1>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header"><span>Егор</span><span class="icon-trend">📊</span></div>
+                    <img src="boy.png" alt="Мальчик" class="avatar">
+                    <div class="card-age">Возраст: 7 лет 6 мес.</div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><span>Екатерина</span><span class="icon-trend">📊</span></div>
+                    <img src="girl.png" alt="Девочка" class="avatar">
+                    <div class="card-age">Возраст: 7 лет 1 мес.</div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><span>Сергей</span><span class="icon-trend">📊</span></div>
+                    <img src="boy.png" alt="Мальчик" class="avatar">
+                    <div class="card-age">Возраст: 5 лет 7 мес.</div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><span>Марк</span><span class="icon-trend">📊</span></div>
+                    <img src="boy.png" alt="Мальчик" class="avatar">
+                    <div class="card-age">Возраст: 4 года 9 мес.</div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><span>Алина</span><span class="icon-trend">📊</span></div>
+                    <img src="girl.png" alt="Девочка" class="avatar">
+                    <div class="card-age">Возраст: 4 года 9 мес.</div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><span>Алёна</span><span class="icon-trend">📊</span></div>
+                    <img src="girl.png" alt="Девочка" class="avatar">
+                    <div class="card-age">Возраст: 4 года 10 мес.</div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><span>Алексей</span><span class="icon-trend">📊</span></div>
+                    <img src="boy.png" alt="Мальчик" class="avatar">
+                    <div class="card-age">Возраст: 5 лет 6 мес.</div>
+                </div>
+                <div class="card">
+                    <div class="card-header"><span>Арсений</span><span class="icon-trend">📊</span></div>
+                    <img src="boy.png" alt="Мальчик" class="avatar">
+                    <div class="card-age">Возраст: 4 года 11 мес.</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-window">
+            <div class="modal-header">
+                <h2>Создание рейтинга</h2>
+                <button id="close-modal-btn" class="close-btn">&times;</button>
+            </div>
+            <form id="create-rating-form" class="modal-form">
+                <label>Имя ребенка</label>
+                <div class="input-wrapper">
+                    <span class="input-icon"></span>
+                    <input type="text" placeholder="Имя" required>
+                </div>
+
+                <label>Описание</label>
+                <div class="input-wrapper">
+                    <span class="input-icon"></span>
+                    <input type="text" placeholder="Комментарий">
+                </div>
+
+                <label>Дата рождения</label>
+                <input type="text" required>
+
+                <label>Пол</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male" checked> Мужской</label>
+                    <label><input type="radio" name="gender" value="female"> Женский</label>
+                </div>
+
+                <button type="submit" class="submit-btn">✓ Создать</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
